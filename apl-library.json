@@ -3,7 +3,7 @@
  "package": "gmqtt",
  "version": "1.0.0",
  "title": "مكتبة gmqtt للغة APL",
- "description": "مكتبة gmqtt للغة APL. كلمات عربية للغة APL تلف حزمة gmqtt.",
+ "description": "التعامل مع بروتوكول MQTT بأسماء عربية: التخزين الدائم للرسائل ومسحه.",
  "entry": "gmqtt_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
